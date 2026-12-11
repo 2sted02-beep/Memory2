@@ -12,6 +12,7 @@
 | [dg-video-prompts](skills/dg-video-prompts/SKILL.md) | Flow, Veo, Omni, Dreamina 등 AI 영상 생성용 프롬프트, 이미지 투 비디오, 시작·끝 프레임, 레퍼런스 투 비디오, 대사 포함 실사 영상 및 클립 수정에 사용한다. `영상 프롬프트 ㄱ`, `10초로`, `대사 넣어줘`에 대응한다. |
 | [dg-postproduction](skills/dg-postproduction/SKILL.md) | 영상 편집, 모션그래픽, BGM/효과음/대사/색보정 방향, 예고편 재구성, 시안 피드백, Premiere Pro·After Effects 실무 안내에 사용한다. `피드백 ㄱ`, `편집 ㄱ`, `어케 함?`에 대응한다. |
 | [dg-portfolio-deliverables](skills/dg-portfolio-deliverables/SKILL.md) | 완성 영상 프로젝트를 포트폴리오, 기획서, PPT, 홈페이지 소개, 발표 대본 및 디자인 자료로 정리할 때 사용한다. `포폴용으로`, `발표용`, `내 스타일로`, `기획자용`에 대응한다. |
+| [dg-analog-editorial-style](skills/dg-analog-editorial-style/SKILL.md) | 함동건의 디자인 취향(아날로그 에디토리얼)을 포트폴리오 홈페이지, 캔바, 썸네일, 포스터, 영상 그래픽에 적용하고 AI가 만든 티가 나지 않게 다듬을 때 쓰는 스타일 스킬. |
 
 ## 제작 흐름
 기획 → 시나리오/대사 → 스토리보드 → 캐릭터·공간 기준표 → 이미지 프롬프트/키프레임 → 영상 프롬프트 → 후반 편집/검수 → 포트폴리오.
